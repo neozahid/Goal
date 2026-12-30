@@ -1,0 +1,6 @@
+{
+  "name": "Goal Coaching Centre — GCC Panki",
+  "description": "Goal Coaching Centre, Panki, Palamu — Academic tuition coaching portal for Classes 6th–12th (JAC & CBSE), attendance, fee ledger, progress report card maker, online admissions, and AI study tutor.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
